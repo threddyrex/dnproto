@@ -189,6 +189,7 @@ public class PdsDbTests : IClassFixture<PdsDbTestsFixture>
     {
         // Arrange
         var pdsDb = _fixture.PdsDb;
+        pdsDb.SetConfigProperty("UserDid", "did:example:testuser");
 
         var repoCommitToInsert = new RepoCommit
         {
@@ -221,6 +222,7 @@ public class PdsDbTests : IClassFixture<PdsDbTestsFixture>
     {
         // Arrange
         var pdsDb = _fixture.PdsDb;
+        pdsDb.SetConfigProperty("UserDid", "did:example:testuser");
 
         var repoCommitToInsert = new RepoCommit
         {
